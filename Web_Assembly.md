@@ -103,3 +103,11 @@ The following representations are available in the code.
 
 - `#[repr(C)]`
 - `#[repr(u8)]`
+
+## Game Dev
+
+### Loading Images
+
+### Game loop
+
+#### Limiting FPS
