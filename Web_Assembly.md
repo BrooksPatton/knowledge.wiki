@@ -104,6 +104,24 @@ The following representations are available in the code.
 - `#[repr(C)]`
 - `#[repr(u8)]`
 
+## browser
+
+We need to create a `www` folder where the web part will live.
+
+### index.html
+
+```html
+
+```
+
+### bootstrap.js
+
+### main.js
+
+### package.json
+
+### webpack config
+
 ## Game Dev
 
 ### Loading Images
