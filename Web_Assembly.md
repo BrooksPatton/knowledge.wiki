@@ -116,16 +116,62 @@ We need to create a `www` folder where the web part will live.
 
 ### bootstrap.js
 
-### main.js
+```javascript
+import("./index.js").catch((e) =>
+  console.error("Error importing `index.js`:", e)
+);
+```
 
 ### package.json
 
+```json
+{
+  "name": "meetup_obs_overlay",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "dev": "webpack --config webpack.config.js serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brooks-builds/meetup_obs_overlay.git"
+  },
+  "author": "Brooks Patton",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/brooks-builds/meetup_obs_overlay/issues"
+  },
+  "homepage": "https://github.com/brooks-builds/meetup_obs_overlay#readme",
+  "devDependencies": {
+    "copy-webpack-plugin": "^6.3.2",
+    "cypress": "^5.6.0",
+    "html-webpack-plugin": "^4.5.0",
+    "webpack": "^5.6.0",
+    "webpack-cli": "^4.2.0",
+    "webpack-dev-server": "^3.11.0"
+  }
+}
+```
+
 ### webpack config
 
-## Game Dev
+```javascript
+const CopyWebpackPlugin = require("copy-webpack-plugin");
+const path = require("path");
+const HtmlWebpackPlugin = require("html-webpack-plugin");
 
-### Loading Images
-
-### Game loop
-
-#### Limiting FPS
+module.exports = {
+  entry: "./bootstrap.js",
+  output: {
+    path: path.resolve(__dirname, "dist"),
+    filename: "bootstrap.js",
+  },
+  mode: "development",
+  plugins: [new HtmlWebpackPlugin({ template: "./index.html" })],
+  devServer: {
+    liveReload: true,
+  },
+};
+```
