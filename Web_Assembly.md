@@ -22,6 +22,7 @@ version = "0.1.0"
 [dependencies]
 # required for wasm projects
 wasm-bindgen = "0.2.63"
+web-sys = { version = "0.3.45", features = ['Document', 'Window', 'Element', 'HtmlElement', 'Node', 'console'] }
 
 # These are crates that are compatible with wasm projects
 rand = { version="0.7.3", features= ["wasm-bindgen"] }
@@ -174,4 +175,10 @@ module.exports = {
     liveReload: true,
   },
 };
+```
+
+### Logging to the console
+
+```rust
+console::log_1(&meetup_title.into());
 ```
