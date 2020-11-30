@@ -11,6 +11,7 @@ struct GameObject {
     width: f32, // full width of the game object
     height: f32, // full height of the game object
     location: Point2<f32>, // center position of the game object in the world
+    draw_system: Option<Box<dyn DrawSystem>>
 }
 ```
 
