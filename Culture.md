@@ -6,4 +6,10 @@ Experimenting is a huge part of a successful business. We need to keep ourselves
 
 ### Videos
 
-* [Establishing experimentation as a core part of your project workflow](https://youtu.be/_WCRh-5zOO0)
+- [Establishing experimentation as a core part of your project workflow](https://youtu.be/_WCRh-5zOO0)
+
+## Overwork
+
+## Terrible Titles
+
+### Rockstar
