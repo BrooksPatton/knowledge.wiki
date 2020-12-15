@@ -13,3 +13,16 @@ In the cargo.toml file add this
 ## Tools
 
 ### Cargo Generate
+
+## Traits
+
+### Adding Derive Debug to a trait
+
+```rust
+pub trait MyTrait
+  where
+    Self: std::fmt::Debug
+ {
+  fn do_something(&self);
+}
+```
