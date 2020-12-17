@@ -20,3 +20,22 @@ The draw system for the game object would then take in the game object width, he
 ```rust
 let draw_params = DrawParam::new().dest([location.x - image_width / 2.0, location.y - image_height / 2.0])?;
 ```
+
+### Drawing
+
+We want to draw as fast as possible, put for objects that are moving (aka has a velocity) and our update function is firing at a different rate than the draw function then we will want to have each draw function change the position of the character based on how long its been since the last update function ran. For example, if we have a game object that has the following characteristics
+
+```rust
+player.location // Vector2<0.0, 0.0>
+player.velocity // Vector2<0.0, 5.0>
+```
+
+We know that the next time that we update the player, then the location will be five. But if we have several draw functions before that update happens, then for each of those draws then the player will stay at position 0 until jumping to 5. If our computers can handle the extra draws then we should reward the player with really smooth draws. We can do this by calculating what percentage between updates we are and predict where the player would be.
+
+How we do this is
+
+1. Get the remaining time since we last ran the update function in milliseconds
+1. Get the duration between each update function run. For example if we are running updates at 60fps, then it would be 1/60 or 16.667 ms
+1. divide the remaining time by the update fps to get the fraction of time we are between updates.
+1. Multiply this time by the current known velocity of the game object
+1. Add the product to the current location to get the estimated location.
