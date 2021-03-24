@@ -1,0 +1,95 @@
+{
+  "main": {
+    "id": "b9234206fd6bf788",
+    "type": "split",
+    "children": [
+      {
+        "id": "d9cf20016c95068d",
+        "type": "leaf",
+        "active": true,
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "GameDev/Game_Dev.md",
+            "mode": "source"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "759c81529d3f6044",
+    "type": "split",
+    "children": [
+      {
+        "id": "2648753735cee3ff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "38044930b013aace",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "08255390c84b63e1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ffe598c2beda6533",
+    "type": "split",
+    "children": [
+      {
+        "id": "c87790573f6c7543",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "49c4dadfe9a6b61c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "GameDev/Game_Dev.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "lastOpenFiles": [
+    "GameDev/Game_Dev.md",
+    "GameDev/Game_Design.md",
+    "Computer Science/Computer_Science.md",
+    "Home.md",
+    "Programming/Computer_Science.md"
+  ]
+}

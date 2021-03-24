@@ -1,4 +1,6 @@
 # Computer Science
+## Links
+- [[Binary_Search]]
 
 ## Big O
 
