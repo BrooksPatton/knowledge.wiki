@@ -1,6 +1,5 @@
 # Game Dev
 ## Links
-- [[Game_Design]]
 
 ## Game Objects
 

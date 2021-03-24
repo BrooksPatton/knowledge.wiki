@@ -4,15 +4,12 @@
     "type": "split",
     "children": [
       {
-        "id": "8278d527e6269aec",
+        "id": "a7bc95c22bdbda2c",
         "type": "leaf",
         "active": true,
         "state": {
-          "type": "markdown",
-          "state": {
-            "file": "old/Github_Actions.md",
-            "mode": "source"
-          }
+          "type": "empty",
+          "state": {}
         }
       }
     ],
@@ -69,7 +66,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "old/Github_Actions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -85,15 +81,15 @@
     "width": 300
   },
   "lastOpenFiles": [
-    "old/Github_Actions.md",
-    "old/GGEZ.md",
-    "old/Getting_Stuff_Done.md",
     "old/Game_Dev.md",
     "old/Game_Design.md",
-    "gamedev/gamedev.md",
-    "old/Culture.md",
-    "old/Computer_Science.md",
     "Home.md",
-    "soft skills/Untitled.md"
+    "Culture.md",
+    "soft skills/soft skills.md",
+    "soft skills/closing the loop.md",
+    "gamedev/gamedev.md",
+    "gamedev/Game_Design.md",
+    "gamedev/Game_Dev.md",
+    "Computer Science/Computer_Science.md"
   ]
 }
