@@ -1,14 +1,14 @@
 {
   "main": {
-    "id": "b9234206fd6bf788",
+    "id": "129f8cc5c5a34347",
     "type": "split",
     "children": [
       {
-        "id": "a7bc95c22bdbda2c",
+        "id": "144aaa312a846e4a",
         "type": "leaf",
         "active": true,
         "state": {
-          "type": "empty",
+          "type": "graph",
           "state": {}
         }
       }
@@ -16,15 +16,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "759c81529d3f6044",
+    "id": "647e77c9fc17b7c2",
     "type": "split",
     "children": [
       {
-        "id": "2648753735cee3ff",
+        "id": "c4a147d47e1444ab",
         "type": "tabs",
         "children": [
           {
-            "id": "38044930b013aace",
+            "id": "c65b919001898b4a",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -32,7 +32,7 @@
             }
           },
           {
-            "id": "08255390c84b63e1",
+            "id": "573d89368d534036",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -53,15 +53,15 @@
     "width": 300
   },
   "right": {
-    "id": "ffe598c2beda6533",
+    "id": "75e841dd87c8ac21",
     "type": "split",
     "children": [
       {
-        "id": "c87790573f6c7543",
+        "id": "6eb659a510ee4735",
         "type": "tabs",
         "children": [
           {
-            "id": "49c4dadfe9a6b61c",
+            "id": "3991393f23c43bb5",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -70,7 +70,7 @@
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "backlinkCollapsed": false,
-                "unlinkedCollapsed": false
+                "unlinkedCollapsed": true
               }
             }
           }
@@ -78,18 +78,13 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "lastOpenFiles": [
-    "old/Game_Dev.md",
-    "old/Game_Design.md",
-    "Home.md",
-    "Culture.md",
-    "soft skills/soft skills.md",
-    "soft skills/closing the loop.md",
-    "gamedev/gamedev.md",
-    "gamedev/Game_Design.md",
-    "gamedev/Game_Dev.md",
-    "Computer Science/Computer_Science.md"
+    "GameDev/gamedev.md",
+    "GameDev/Untitled.md",
+    "Rust.md",
+    "Home.md"
   ]
 }
