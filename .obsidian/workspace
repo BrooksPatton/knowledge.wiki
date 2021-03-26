@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "GameDev/skills to learn.md",
+            "file": "VR/chat application.md",
             "mode": "source"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "GameDev/skills to learn.md",
+                "file": "VR/chat application.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -85,15 +85,15 @@
     "width": 300
   },
   "lastOpenFiles": [
-    "GameDev/skills to learn.md",
+    "VR/chat application.md",
+    "VR/vr.md",
+    "chat application.md",
     "Home.md",
-    "Systems Administration/Systems Administration.md",
     "Untitled.md",
+    "GameDev/skills to learn.md",
+    "Systems Administration/Systems Administration.md",
     "old/Game_Dev.md",
     "old/Game_Design.md",
-    "Culture.md",
-    "soft skills/soft skills.md",
-    "soft skills/closing the loop.md",
-    "gamedev/gamedev.md"
+    "Culture.md"
   ]
 }
