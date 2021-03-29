@@ -1,5 +1,0 @@
-# Management
-
-## Overtime
-
-## Estimating projects

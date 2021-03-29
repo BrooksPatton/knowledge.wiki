@@ -8,11 +8,8 @@
         "type": "leaf",
         "active": true,
         "state": {
-          "type": "markdown",
-          "state": {
-            "file": "VR/chat application.md",
-            "mode": "source"
-          }
+          "type": "graph",
+          "state": {}
         }
       }
     ],
@@ -69,7 +66,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "VR/chat application.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -85,15 +81,15 @@
     "width": 300
   },
   "lastOpenFiles": [
-    "VR/chat application.md",
-    "VR/vr.md",
-    "chat application.md",
-    "Home.md",
-    "Untitled.md",
-    "GameDev/skills to learn.md",
+    "Environment Variables.md",
     "Systems Administration/Systems Administration.md",
+    "Home.md",
+    "Tech to check out.md",
+    "Untitled.md",
     "old/Game_Dev.md",
     "old/Game_Design.md",
-    "Culture.md"
+    "GameDev/skills to learn.md",
+    "GameDev/gamedev.md",
+    "old/Culture.md"
   ]
 }
