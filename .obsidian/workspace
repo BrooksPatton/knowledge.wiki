@@ -8,8 +8,11 @@
         "type": "leaf",
         "active": true,
         "state": {
-          "type": "graph",
-          "state": {}
+          "type": "markdown",
+          "state": {
+            "file": "Discuss/topics to discuss.md",
+            "mode": "source"
+          }
         }
       }
     ],
@@ -66,6 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Discuss/topics to discuss.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -81,15 +85,15 @@
     "width": 300
   },
   "lastOpenFiles": [
+    "Discuss/topics to discuss.md",
+    "Discuss/culture.md",
+    "Culture/topics to discuss.md",
+    "Culture/culture.md",
+    "Untitled.md",
+    "Home.md",
     "vim.md",
     "Systems Administration/Systems Administration.md",
     "Environment Variables.md",
-    "Home.md",
-    "Tech to check out.md",
-    "Untitled.md",
-    "old/Game_Dev.md",
-    "old/Game_Design.md",
-    "GameDev/skills to learn.md",
-    "GameDev/gamedev.md"
+    "Tech to check out.md"
   ]
 }
