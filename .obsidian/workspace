@@ -6,7 +6,6 @@
       {
         "id": "a7bc95c22bdbda2c",
         "type": "leaf",
-        "active": true,
         "state": {
           "type": "graph",
           "state": {}
@@ -69,6 +68,8 @@
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": false
               }
@@ -80,6 +81,7 @@
     "direction": "horizontal",
     "width": 300
   },
+  "active": "a7bc95c22bdbda2c",
   "lastOpenFiles": [
     "GameDev/skills to learn.md",
     "vim.md",
