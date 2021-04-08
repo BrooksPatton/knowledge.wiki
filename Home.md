@@ -10,3 +10,15 @@ I am keeping a wiki of knowledge that I will refer back to here. It isn't a blog
 - [[vr]]
 - [[projects]]
 - [[culture]]
+
+## Skills to Learn
+### Gamedev
+- Abstract the queries from BBECS into something nicer
+- Event based message passing in ECS systems (something like the observer pattern but maybe better for Rust?)
+- Shaders
+- Multiplayer
+- Bitmasking
+
+### Rust
+
+- Rust Macros

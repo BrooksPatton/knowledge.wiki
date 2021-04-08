@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "GameDev/skills to learn.md",
+            "file": "Home.md",
             "mode": "source"
           }
         }
@@ -68,7 +68,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "GameDev/skills to learn.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -87,15 +87,15 @@
   },
   "active": "a7bc95c22bdbda2c",
   "lastOpenFiles": [
-    "GameDev/skills to learn.md",
-    "vim.md",
-    "Systems Administration/Systems Administration.md",
-    "Environment Variables.md",
     "Home.md",
-    "Tech to check out.md",
+    "gamedev/skills to learn.md",
+    "gamedev/gamedev.md",
+    "Discuss/topics to discuss.md",
+    "Discuss/culture.md",
+    "Culture/topics to discuss.md",
+    "Culture/culture.md",
     "Untitled.md",
-    "old/Game_Dev.md",
-    "old/Game_Design.md",
-    "GameDev/gamedev.md"
+    "vim.md",
+    "Systems Administration/Systems Administration.md"
   ]
 }
