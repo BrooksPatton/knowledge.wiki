@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Home.md",
+            "file": "soft skills/Phsycological Safety.md",
             "mode": "source"
           }
         }
@@ -68,7 +68,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "soft skills/Phsycological Safety.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -87,15 +87,15 @@
   },
   "active": "a7bc95c22bdbda2c",
   "lastOpenFiles": [
+    "Phsycological Safety.md",
+    "soft skills/soft skills.md",
+    "soft skills/closing the loop.md",
+    "Discuss/topics to discuss.md",
     "Home.md",
     "gamedev/skills to learn.md",
     "gamedev/gamedev.md",
-    "Discuss/topics to discuss.md",
     "Discuss/culture.md",
     "Culture/topics to discuss.md",
-    "Culture/culture.md",
-    "Untitled.md",
-    "vim.md",
-    "Systems Administration/Systems Administration.md"
+    "Culture/culture.md"
   ]
 }
