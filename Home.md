@@ -10,6 +10,7 @@ I am keeping a wiki of knowledge that I will refer back to here. It isn't a blog
 - [[vr]]
 - [[projects]]
 - [[culture]]
+- [[Getting Stuff Done]]
 
 ## Skills to Learn
 ### Gamedev
