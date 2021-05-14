@@ -19,6 +19,8 @@ Very good for complex systems where there is a lot of unknown, and there is a lo
 
 Sometimes we have to use a TFS framework for something that we would normally consider good for a systems thinking approach. For example climate change can affect how a product can survive once deployed. A system that was previously considered closed (the climate) is now open because it is changing and not in a predictable way.
 
+People are much more important in TFS, as systems are open and must be able to handle adaptation quickly. The people working in these system must be able to adapt, which means they need the knowledge and authority to make decisions and act on them quickly instead of just being part of the system.
+
 ### Leadership
 
 Must be multi-level, as in we need to have more leaders at every level, including individual contributors so that everyone can influence everyone else so that we can adapt quickly at the organizational level.
