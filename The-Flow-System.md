@@ -26,3 +26,11 @@ People are much more important in TFS, as systems are open and must be able to h
 Must be multi-level, as in we need to have more leaders at every level, including individual contributors so that everyone can influence everyone else so that we can adapt quickly at the organizational level.
 
 Think of the difference between a ship, where a single captain gets the information passed up through the ranks, thinks, and then makes a decision to steer left. And a flock of fish who steer left all at the same time without a single leader making that decision.
+
+# Why
+
+Profit is not a good why for a company. Profit is not a long-term strategy for any organization.
+
+# Iron Triangle
+
+It is a false statement that 
