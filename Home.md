@@ -11,6 +11,7 @@ I am keeping a wiki of knowledge that I will refer back to here. It isn't a blog
 - [[projects]]
 - [[culture]]
 - [[Getting Stuff Done]]
+- [[node.js]]
 
 ## Skills to Learn
 ### Gamedev
