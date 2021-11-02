@@ -13,6 +13,7 @@ I am keeping a wiki of knowledge that I will refer back to here. It isn't a blog
 - [[Getting Stuff Done]]
 - [[node.js]]
 - [[Productivity]]
+- [[aws]]
 
 ## Skills to Learn
 ### Gamedev
