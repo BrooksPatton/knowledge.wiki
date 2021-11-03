@@ -22,3 +22,11 @@ At this point we can cd into the drive and use it for whatever we want
 ## Snapshots
 
 We can snapshot to create a backup at any point in time, even if the instance has the volume mounted.
+
+## Types
+
+Different types of drives can be used for tuning performance for cost, IOPS, and/or size
+
+PIOPS (Provisioned IOPS) support multi-instance attachments. This only works within the same availability zone.
+
+Has to be a special cluster-aware file system.

@@ -81,3 +81,9 @@ We can purchase instances which will get us a cheaper rate however we need to re
 Pay per second after the first minute
 
 Can delete any time
+
+# Instance Store
+
+This is a physical hard drive attached to the computer that the instance is on. Since we cannot promise what computer the instance will run on, the instance store is ephemeral and will be lost when the instance is shut down.
+
+The benefits are that it is super fast.

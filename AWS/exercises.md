@@ -35,5 +35,48 @@
   - [ ] console
   - [ ] cli
 - [ ] Writing a user data script for bootstrapping an EC2 instance
+- [ ] Connecting to the instance via SSH
+- [ ] Start an EC2 instance with an instance store
 
-## Scrimmages
+#### Security Groups
+
+- [ ] Creating a security group
+  - [ ] console
+  - [ ] cli
+
+#### EBS
+
+- [ ] Creating an EBS
+  - [ ] console
+  - [ ] cli
+- [ ] Adding an EBS to an instance
+  - [ ] console
+  - [ ] cli
+- [ ] Mounting an EBS from within an instance
+- [ ] creating a snapshot
+  - [ ] console
+  - [ ] cli
+
+#### AMI
+
+- [ ] Create an AMI
+- [ ] Launch an instance from an AMI
+  - [ ] console
+  - [ ] cli
+
+### EFS
+
+- [ ] Create an EFS
+  - [ ] console
+  - [ ] cli
+- [ ] mount an EFS to an image
+  - [ ] console from EFS
+- [ ] Delete an EFS drive
+  - [ ] console
+  - [ ] cli
+
+## drill combos
+
+- [ ] copy an EBS volume from an instance on one availability zone to another
+- [ ] write a script that will terminate all instances in a region
+- [ ] provision an EBS volume and attach it to at least 2 instances at the same time
