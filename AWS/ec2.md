@@ -2,8 +2,9 @@
 
 ## External Links
 
-- [[SecurityGroups]]
 - [[ebs]]
+- [[load balancers]]
+- [[SecurityGroups]]
 
 # Initial Configuration
 
