@@ -16,3 +16,11 @@ Can route to
 - ECS tasks
 - Lambda functions
 - Private IP addresses
+
+Has an expected 400 ms latency
+
+### Network
+
+Can forward any TCP and UDP traffic
+
+Lower latency, aroudn 100 ms
