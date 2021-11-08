@@ -84,6 +84,6 @@
 ## drill combos
 
 - [ ] copy an EBS volume from an instance on one availability zone to another
-- [ ] write a script that will terminate all instances in a region
+- [ ] write a script that will terminate all instances
 - [ ] provision an EBS volume and attach it to at least 2 instances at the same time
 - [ ] Create three simple micro web applications each running on a different EC2 instance listening to different routes. Then create an Application Load Balancer to forward traffic to each instance based on the URI path

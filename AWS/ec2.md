@@ -2,6 +2,7 @@
 
 ## External Links
 
+- [[auto scaling groups]]
 - [[ebs]]
 - [[load balancers]]
 - [[SecurityGroups]]
