@@ -7,6 +7,7 @@
 - [ ] Build a full-stack web application and host it on AWS
   - [ ] database
     - [ ] Use RDS
+    - [ ] not accessible to the internet (private subnet)
   - [ ] api
     - [ ] auto scaling group
   - [ ] front end

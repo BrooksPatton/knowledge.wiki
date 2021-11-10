@@ -11,7 +11,7 @@
 
 We can use the `User Config` to set up a initial configuration on launch
 
-# User Config
+### User Config
 
 Script that will run as root when the instance is first created.
 
