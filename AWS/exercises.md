@@ -2,14 +2,10 @@
 
 ## Drills
 
-## scrimmages
+## final project
 
-- [ ] Build a full-stack web application and host it on AWS
-  - [ ] database
-    - [ ] Use RDS
-    - [ ] not accessible to the internet (private subnet)
-  - [ ] api
-    - [ ] auto scaling group
-  - [ ] front end
-    - [ ] auto scaling group
-  - [ ] An application load balancer should route to the appropriate destinations from the outside world
+### Requirements
+
+Build a website that has the following features
+
+- [ ] Hosted on AWS EC2 instances
