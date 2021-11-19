@@ -1,5 +1,9 @@
 # AWS
 
+## Questions
+
+- [ ] Are Readers in databases read only?
+
 ## Drills
 
 - IAM
