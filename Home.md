@@ -25,6 +25,8 @@ I am keeping a wiki of knowledge that I will refer back to here. It isn't a blog
 
 ### Programming
 
+- [[new app development checklist]]
+
 #### General
 
 - Mixin pattern
