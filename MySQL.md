@@ -12,3 +12,9 @@
 
 # Create a user
 
+## Create the user
+
+`CREATE USER 'admin'@'localhost' IDENTIFIED BY '{{password}}';`
+
+## Assign permissions
+
