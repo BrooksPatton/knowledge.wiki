@@ -16,5 +16,10 @@
 
 `CREATE USER 'admin'@'localhost' IDENTIFIED BY '{{password}}';`
 
-## Assign permissions
+# Altering a table
 
+## Adding a default value to a column
+
+```sql
+alter table <table name> alter column <column name> set default <value>;
+```
